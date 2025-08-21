@@ -1,24 +1,19 @@
 import React from 'react';
-import logo from './logo.svg';
+import { Toolbar } from './components/Toolbar';
+import { IllustrationCanvas } from './components/IllustrationCanvas';
+import { AgentInterface } from './components/AgentInterface';
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="h-screen flex flex-col bg-gray-50">
+      <Toolbar />
+      <div className="flex-1 flex">
+        <div className="flex-1">
+          <IllustrationCanvas />
+        </div>
+        <AgentInterface />
+      </div>
     </div>
   );
 }
